@@ -1,17 +1,20 @@
-import { getFirestore } from "firebase/firestore";
+
 import { initializeApp } from "firebase/app";
+import { getFirestore } from "firebase/firestore";
+import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  //   // COPY this from your Firebase Console
-  //   apiKey: "your-api-key-goes-here",
-  //   authDomain: "your-project-name-here.firebaseapp.com",
-  //   databaseURL: "https://your-project-name-here.firebaseio.com",
-  //   projectId: "your-project-name-here",
-  //   storageBucket: "your-project-name.appspot.com",
-  //   messagingSenderId: "xxxxxxxx",
+  apiKey: "AIzaSyCoUwCvdbSwpZwt4flitU0cyUgAm0EaceI",
+  authDomain: "cis371-brew-portal.firebaseapp.com",
+  projectId: "cis371-brew-portal",
+  storageBucket: "cis371-brew-portal.firebasestorage.app",
+  messagingSenderId: "873747694296",
+  appId: "1:873747694296:web:4a06836432165cb7bbcdad",
 };
 
 const app = initializeApp(firebaseConfig);
-const db = getFirestore(app);
+
+export const db = getFirestore(app);
+export const auth = getAuth(app);
 
 export default db;
